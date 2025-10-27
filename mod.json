@@ -1,0 +1,35 @@
+{
+	"geode": "4.9.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"tags": ["interface", "joke", "modtober25"],
+	"id": "limestone.cursed_percentages",
+	"name": "Cursed Percentages",
+	"version": "v1.0.0",
+	"developer": "Limestone",
+	"description": "Percentages appear cursed...",
+	"dependencies": {
+		"geode.node-ids": ">=v1.20.0"
+	},
+		"settings": {
+		"disable": {
+			"type": "bool",
+			"name": "Disable Mod",
+			"default": false
+		},
+		"only cursed numbers": {
+			"type": "bool", 
+			"name": "Only Affect Bad Numbers",
+			"default": false
+		},
+		"no": {
+			"type": "bool",
+			"name": "Just No",
+			"default": false
+		}
+	}
+}
